@@ -1,0 +1,148 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="hero-section">
+
+<div class="row align-items-center">
+
+    <!-- LEFT: PASSPORT PHOTO -->
+    <div class="col-lg-3 text-center mb-5 mb-lg-0">
+
+        <div class="profile-photo-wrapper">
+
+            <img
+                src="{{ url_for('static', filename='images/Passport.jpeg') }}"
+                alt="Muhammad Syahid"
+                class="profile-photo"
+            >
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT: INTRODUCTION -->
+    <div class="col-lg-9">
+
+        <span class="hero-badge">
+            DATA • TECHNOLOGY • INNOVATION
+        </span>
+
+        <h1 class="hero-title mt-4">
+            Hi, I'm
+            <span>Muhammad Syahid.</span>
+        </h1>
+
+        <p class="hero-subtitle">
+            Data Analytics & Digital Innovation Enthusiast
+        </p>
+
+        <p class="hero-description">
+            I enjoy transforming data into meaningful
+            insights, building intelligent applications,
+            and exploring how technology can improve
+            business processes.
+        </p>
+
+        <div class="mt-4">
+
+            <a href="{{ url_for('portfolio') }}"
+               class="btn btn-primary btn-lg me-2">
+                Explore My Work
+            </a>
+
+            <a href="{{ url_for('about') }}"
+               class="btn btn-outline-light btn-lg">
+                About Me
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<section class="section-padding">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2 class="section-title">
+                What I Do
+            </h2>
+
+            <p class="text-muted">
+                Combining analytics, technology and innovation.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">📊</div>
+
+                    <h4>Data Analytics</h4>
+
+                    <p>
+                        Transforming complex datasets into
+                        actionable business insights using
+                        Python, SQL and visualization tools.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">💻</div>
+
+                    <h4>Application Development</h4>
+
+                    <p>
+                        Developing Python applications,
+                        dashboards and automation tools
+                        to simplify workflows.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">🚀</div>
+
+                    <h4>Digital Innovation</h4>
+
+                    <p>
+                        Exploring emerging technologies
+                        and practical solutions that
+                        improve business efficiency.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}
